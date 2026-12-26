@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="plugin.video.directvguide" name="Spark TV Guide" version="8.0.1" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
+ <extension point="xbmc.service" library="service.py"/>
+ <extension point="kodi.context.item">
+  <menu id="kodi.core.main">
+   <item library="context.py"><label>Spark TV Guide settings</label><visible>String.IsEqual(ListItem.Property(Addon.ID),plugin.video.directvguide) | String.Contains(ListItem.FolderPath,plugin.video.directvguide) | String.Contains(ListItem.FileNameAndPath,plugin.video.directvguide)</visible></item>
+  </menu>
+ </extension>
+ <extension point="xbmc.addon.metadata">
+  <summary>Satellite-style TV guide that plays from your own Kodi add-ons</summary>
+  <description>Time-grid guide with favourites, channel list import and a source picker for installed video add-ons.</description>
+  <platform>all</platform><license>MIT</license>
+  <news>8.0.0: channel source scanning, theme previews, reminders list, parental lock.</news>
+  <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+ </extension>
+</addon>
+<addon id="plugin.audio.sparkpodcasts" name="Spark Podcasts" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Add your favourite podcast feeds and play episodes on the TV</summary><description>Add your favourite podcast feeds and play episodes on the TV</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.audio.sparkradio" name="Spark Radio" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Internet radio from Canada, the USA and the Philippines via radio-browser.info</summary><description>Internet radio from Canada, the USA and the Philippines via radio-browser.info</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkclassics" name="Spark Classic Movies" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Films marked public domain on the Internet Archive</summary><description>Films marked public domain on the Internet Archive</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkplaylists" name="Spark Playlists" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>video audio</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Plays your own M3U playlists, sorted into folders that Spark TV Guide can scan</summary><description>Plays your own M3U playlists, sorted into folders that Spark TV Guide can scan</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkspace" name="Spark Space TV" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Videos from the NASA image and video library</summary><description>Videos from the NASA image and video library</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparktonight" name="Spark TV Tonight" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Tonight's prime-time TV listings for Canada and the USA, from TVmaze (CC BY-SA)</summary><description>Tonight's prime-time TV listings for Canada and the USA, from TVmaze (CC BY-SA)</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkweather" name="Spark Weather" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Seven-day forecast for any city, from Open-Meteo</summary><description>Seven-day forecast for any city, from Open-Meteo</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="repository.sparktv" name="Spark TV Repository" version="1.0.0" provider-name="Gamerfronts">
+ <extension point="xbmc.addon.repository" name="Spark TV Repository">
+  <dir>
+   <info compressed="false">https://gamerfronts.github.io/Spark-TV-Guide/repo/addons.xml</info>
+   <checksum>https://gamerfronts.github.io/Spark-TV-Guide/repo/addons.xml.md5</checksum>
+   <datadir zip="true">https://gamerfronts.github.io/Spark-TV-Guide/repo/</datadir>
+  </dir>
+ </extension>
+ <extension point="xbmc.addon.metadata"><summary>Spark TV apps by Gamerfronts</summary><description>Spark TV Guide and its companion apps.</description><platform>all</platform><assets><icon>icon.png</icon></assets></extension>
+</addon>
+</addons>
