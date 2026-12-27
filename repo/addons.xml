@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.directvguide" name="Spark TV Guide" version="10.4.0" provider-name="Gamerfronts">
+<addon id="plugin.video.directvguide" name="Spark TV Guide" version="11.1.0" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.service" library="service.py"/>
