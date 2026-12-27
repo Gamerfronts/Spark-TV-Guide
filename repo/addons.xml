@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.directvguide" name="Spark TV Guide" version="9.2.0" provider-name="Gamerfronts">
+<addon id="plugin.video.directvguide" name="Spark TV Guide" version="10.0.0" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.service" library="service.py"/>
@@ -19,47 +19,67 @@
   <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
  </extension>
 </addon>
-<addon id="plugin.audio.sparkpodcasts" name="Spark Podcasts" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.audio.sparkpodcasts" name="Spark Podcasts" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Add your favourite podcast feeds and play episodes on the TV</summary><description>Add your favourite podcast feeds and play episodes on the TV</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.audio.sparkradio" name="Spark Radio" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.audio.sparkradio" name="Spark Radio" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Internet radio from Canada, the USA and the Philippines via radio-browser.info</summary><description>Internet radio from Canada, the USA and the Philippines via radio-browser.info</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparkclassics" name="Spark Classic Movies" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparkclassics" name="Spark Classic Movies" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Films marked public domain on the Internet Archive</summary><description>Films marked public domain on the Internet Archive</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparkplaylists" name="Spark Playlists" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparkcountdown" name="Spark Countdown" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Days left until New Year, Christmas and your own dates</summary><description>Days left until New Year, Christmas and your own dates</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkgallery" name="Spark Art Gallery" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>image</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Public domain masterpieces from the Art Institute of Chicago on your TV</summary><description>Public domain masterpieces from the Art Institute of Chicago on your TV</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkplaylists" name="Spark Playlists" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video audio</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Plays your own M3U playlists, sorted into folders that Spark TV Guide can scan</summary><description>Plays your own M3U playlists, sorted into folders that Spark TV Guide can scan</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparkspace" name="Spark Space TV" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparkrecipes" name="Spark Recipes" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Browse recipes from TheMealDB and read them on the big screen</summary><description>Browse recipes from TheMealDB and read them on the big screen</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkspace" name="Spark Space TV" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Videos from the NASA image and video library</summary><description>Videos from the NASA image and video library</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparkstreamers" name="Spark Streamer TV" version="1.1.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparkstreamers" name="Spark Streamer TV" version="1.1.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Your favourite streamers as TV channels</summary><description>Random clips and live Twitch channels with profile pictures, plus your own YouTube and stream links. Watching Twitch needs the Twitch add-on.</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparktonight" name="Spark TV Tonight" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparktonight" name="Spark TV Tonight" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Tonight's prime-time TV listings for Canada and the USA, from TVmaze (CC BY-SA)</summary><description>Tonight's prime-time TV listings for Canada and the USA, from TVmaze (CC BY-SA)</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparkweather" name="Spark Weather" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparktrivia" name="Spark Trivia" version="1.0.0" provider-name="Gamerfronts">
+ <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+ <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary>Ten-question TV quiz from Open Trivia DB (CC BY-SA)</summary><description>Ten-question TV quiz from Open Trivia DB (CC BY-SA)</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+</addon>
+<addon id="plugin.video.sparkweather" name="Spark Weather" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>executable</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Seven-day forecast for any city, from Open-Meteo</summary><description>Seven-day forecast for any city, from Open-Meteo</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="repository.sparktv" name="Spark TV Repository" version="1.0.0" provider-name="Gamerfronts">
+<addon id="repository.sparktv" name="Spark TV Repository" version="1.0.1" provider-name="Gamerfronts">
  <extension point="xbmc.addon.repository" name="Spark TV Repository">
   <dir>
    <info compressed="false">https://gamerfronts.github.io/Spark-TV-Guide/repo/addons.xml</info>
