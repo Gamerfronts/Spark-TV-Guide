@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.directvguide" name="Spark TV Guide" version="8.1.0" provider-name="Gamerfronts">
+<addon id="plugin.video.directvguide" name="Spark TV Guide" version="9.0.0" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.service" library="service.py"/>
  <extension point="kodi.context.item">
   <menu id="kodi.core.main">
    <item library="context.py"><label>Spark TV Guide settings</label><visible>String.IsEqual(ListItem.Property(Addon.ID),plugin.video.directvguide) | String.Contains(ListItem.FolderPath,plugin.video.directvguide) | String.Contains(ListItem.FileNameAndPath,plugin.video.directvguide)</visible></item>
+   <item library="ctx_folder.py"><label>Add to Spark channel sources</label><visible>ListItem.IsFolder + String.StartsWith(ListItem.FolderPath,plugin://) + !String.Contains(ListItem.FolderPath,plugin.video.directvguide)</visible></item>
+   <item library="ctx_stream.py"><label>Use for a Spark channel</label><visible>!ListItem.IsFolder + String.StartsWith(ListItem.FileNameAndPath,plugin://) + !String.Contains(ListItem.FileNameAndPath,plugin.video.directvguide)</visible></item>
   </menu>
  </extension>
  <extension point="xbmc.addon.metadata">
@@ -42,10 +44,10 @@
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Videos from the NASA image and video library</summary><description>Videos from the NASA image and video library</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.video.sparkstreamers" name="Spark Streamer TV" version="1.0.0" provider-name="Gamerfronts">
+<addon id="plugin.video.sparkstreamers" name="Spark Streamer TV" version="1.1.0" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
- <extension point="xbmc.addon.metadata"><summary>Your favourite streamers as TV channels</summary><description>Live Twitch channels with profile pictures, plus your own YouTube and stream links. Watching Twitch needs the Twitch add-on.</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+ <extension point="xbmc.addon.metadata"><summary>Your favourite streamers as TV channels</summary><description>Random clips and live Twitch channels with profile pictures, plus your own YouTube and stream links. Watching Twitch needs the Twitch add-on.</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
 <addon id="plugin.video.sparktonight" name="Spark TV Tonight" version="1.0.0" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
