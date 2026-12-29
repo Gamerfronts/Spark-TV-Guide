@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.directvguide" name="Spark TV Guide" version="12.2.1" provider-name="Gamerfronts">
+<addon id="plugin.video.directvguide" name="Spark TV Guide" version="12.2.2" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
  <extension point="xbmc.service" library="service.py"/>
@@ -24,10 +24,10 @@
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Add your favourite podcast feeds and play episodes on the TV</summary><description>Add your favourite podcast feeds and play episodes on the TV</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.audio.sparkradio" name="Spark Radio" version="1.0.1" provider-name="Gamerfronts">
+<addon id="plugin.audio.sparkradio" name="Spark Radio" version="2.0.0" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
- <extension point="xbmc.addon.metadata"><summary>Internet radio from Canada, the USA and the Philippines via radio-browser.info</summary><description>Internet radio from Canada, the USA and the Philippines via radio-browser.info</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
+ <extension point="xbmc.addon.metadata"><summary>Radio with song title, artist and cover art</summary><description>Featured, favourite and searchable stations with a now playing screen. Ported in part from Internet Roadtrip Permanent Radios by TotallyNotSamm (MIT).</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
 <addon id="plugin.video.sparkclassics" name="Spark Classic Movies" version="1.0.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
