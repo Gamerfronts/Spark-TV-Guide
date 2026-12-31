@@ -24,7 +24,7 @@
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Add your favourite podcast feeds and play episodes on the TV</summary><description>Add your favourite podcast feeds and play episodes on the TV</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon></assets></extension>
 </addon>
-<addon id="plugin.audio.sparkradio" name="Spark Radio" version="2.2.0" provider-name="Gamerfronts">
+<addon id="plugin.audio.sparkradio" name="Spark Radio" version="2.2.1" provider-name="Gamerfronts">
  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
  <extension point="xbmc.python.pluginsource" library="main.py"><provides>audio</provides></extension>
  <extension point="xbmc.addon.metadata"><summary>Radio with song title, artist and cover art</summary><description>Featured, favourite and searchable stations with a now playing screen. Ported in part from Internet Roadtrip Permanent Radios by TotallyNotSamm (MIT).</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets></extension>
